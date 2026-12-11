@@ -1,0 +1,10 @@
+name = "studyhub-keepalive"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["0 3 */3 * *"]
+
+[vars]
+SB_URL = "https://ultcymrbezzjslelfuni.supabase.co"
+SB_KEY = "sb_publishable_F24LQQ4w8nWqPozEcJrfUg_s03PBMia"
